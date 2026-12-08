@@ -8,7 +8,7 @@ An interactive software engineering portfolio by **Michael Mochulla**, independe
 
 ## What you can try
 
-- Synthetic BTC, ETH and SOL charts with adjustable history and simulation controls.
+- A static, annotated hypothetical buy-low/sell-high trade illustration, plus synthetic BTC, ETH and SOL session quotes. The illustration is not actual model output or performance evidence.
 - Session cash, equity, paper buys, position closes, total allocation controls, stop-losses and take-profits.
 - A decision walkthrough comparing an eligible candidate, a risk veto and inconclusive evidence.
 - Step-by-step Scout → Risk Analyst → Coordinator explanations, without private rules.
